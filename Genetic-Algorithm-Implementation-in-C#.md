@@ -1,10 +1,12 @@
 After reading a great article and watching tutorial videos about Genetic Algorithm by "The codding train" I decided to implement the code in C#, WPF. 
 
 The original article and video tutorials can be found here:
-     9.1: Genetic Algorithm: Introduction - The Nature of Code
-     From <https://www.youtube.com/watch?v=9zfeTw-uFCw&t=11s> 
-     Chapter 9. The Evolution of Code
-     From <http://natureofcode.com/book/chapter-9-the-evolution-of-code/> 
+
+    *  9.1: Genetic Algorithm: Introduction - The Nature of Code
+      https://www.youtube.com/watch?v=9zfeTw-uFCw&t=11s 
+
+    *  Chapter 9. The Evolution of Code 
+      http://natureofcode.com/book/chapter-9-the-evolution-of-code/
 
 This article will only highlight issues of implementation in C#; The genetic algorithm consists of the following steps 
 
